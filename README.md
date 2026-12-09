@@ -9,9 +9,9 @@
 
 ## 当前规则
 
-| 域名 | 备注 |
-|------|------|
-| geo.skytigris.cn | 入金 |
-| da.tigerfintech.com | 交易 |
-| trade-tbhk.iotaskyt.com | 交易 |
-| trade-tbhk.skytigris.cn | 交易 |
+| 域名 | 备注 | PC | iOS | Android |
+|------|------|:--:|:---:|:-------:|
+| geo.skytigris.cn | 入金 | ✅ | ✅ | ✅ |
+| da.tigerfintech.com | 交易 | ✅ | ✅ | ✅ |
+| trade-tbhk.iotaskyt.com | 交易 | ✅ | ✅ | ✅ |
+| trade-tbhk.skytigris.cn | 交易 |  |  | ✅ |
