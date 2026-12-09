@@ -1,5 +1,5 @@
 # 老虎证券分流规则
-DOMAIN,geo.skytigris.cn # 入金
-DOMAIN,da.tigerfintech.com # 交易
-DOMAIN,trade-tbhk.iotaskyt.com # 交易
-DOMAIN,trade-tbhk.skytigris.cn # 交易
+DOMAIN,geo.skytigris.cn # 入金 | PC、iOS、Android必备
+DOMAIN,da.tigerfintech.com # 交易 | PC、iOS、Android必备
+DOMAIN,trade-tbhk.iotaskyt.com # 交易 | PC、iOS、Android必备
+DOMAIN,trade-tbhk.skytigris.cn # 交易 | Android必备
