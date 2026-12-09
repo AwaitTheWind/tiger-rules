@@ -14,3 +14,4 @@
 | geo.skytigris.cn | 入金 |
 | da.tigerfintech.com | 交易 |
 | trade-tbhk.iotaskyt.com | 交易 |
+| trade-tbhk.skytigris.cn | 交易 |
